@@ -54,6 +54,8 @@ Rename mods
 Merge Mods
 Steam Info cached, considered stale, updated if author not unknown
 Unsubscribe
+Delete
+Unsubscribe and Purge
 Cleanup methods
 
 ### 8 Backup Folder Logic:
@@ -62,6 +64,7 @@ Detect thumbnail issues
 Backup folders (multiple)
 Unsubscribe
 Cleanup methods
+Autobackup of CA files
 
 ### 9 User Mod Folder Logic:
 *
