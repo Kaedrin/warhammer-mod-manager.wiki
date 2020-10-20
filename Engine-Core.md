@@ -1,9 +1,9 @@
 ### 1. Steamworks initialized. 
 * Set up a singleton for Steamworks
 * Set up the core data structs
-Separate Steam Core from UI app
-Separate Profiles from Manager data (KMM -> Profiles, Manager)
-Update Steamworks
+* Separate Steam Core from UI app (Future Task, not important for first pass)
+* Separate Profiles from Manager data in AppData path (KMM -> Profiles, Manager) so that the subfolder for Manager can be deleted instead of telling people delete text files but not the profiles subfolder. Alternatively create two KMM AppData paths (new one for Profiles, existing one for Manager)
+* Update Steamworks version
 
 ### 2. Steam checked to see if it is running. 
 * Add a latency check/timer for when Steam is lost/sleeping/braindead since it's an async call
@@ -30,50 +30,54 @@ Update Steamworks
 * Continue to preference loading once you have a valid location (or game):
 
 ### 4 Preference Loading Logic:
-* Out of date moved to per xml file, per game
-
+* Load the ModManagerSettingsV3 file (up from v2)
+* Add option to bypass Steam for mod info (but not for the ownership check, IsSteamRunning check)
+* Add Backup Path Support (two folders) that stores each game separately within it (by AppData folder name such as x/ThreeKingdoms/a.hak) 
+* Backup path can be set separately for each game
+* Add ability to set which games are backed up (not just all games or only the current game)
+* Add ability to set the path to the UserMods folder for each game that supports Content loading
+* Add ability to set the path to the Upload folder for each game that supports Uploading
+* Backup CA Data Files option added along with a Path 
 
 ### 5 Game Specific Logic:
-* Backup path can be set separately for each game
-Steam Info cached, considered stale, updated if author not unknown
+* Out of date moved to xml file, one entry per game (when possible) _Footnote: Allows for "no code updates" when a patch hits_
+* Ability to disable out of date when not applicable to a title added
+* Steam Info cached, considered stale, updated if author not unknown (Future task, only benefit is to allow Mod Manager to generate HTML based on the steam info for a mod for notes, tags, etc)
+* New version available text added to title bar when an update is available
 
 ### 6 Workshop/Content Folder Logic:
-*
-Detect thumbnail issues
-Cleanup methods
-Load from content by default
+* Data Folder is no longer used. Content Folder is the default behavior in the following manner:
+* Content folder is scanned for thumbnail only folders, empty folders, and invalid files and deleted as needed (known bugs)
+* Data Folder is scanned user mods and thumbnails and any found are removed
+* If the Backup CA Files is enabled, Timestamp between Data and CAPath is compared for each CA mod and if a difference is detected the mod is copied
+* Timestamp between Content Folder and UserMods is compared for each mod and if a difference is detected the following copy logic begins:
 
-### 7 Data Folder Logic:
-*
-Detect thumbnail issues
-Cleanup methods
+### 7 File Copy Logic:
+* If the number of Backup Copies is 1:
+* Timestamp between UserMods and Backup1 is compared for each mod and if a difference is detected the mod is copied
+* Timestamp between Content and UserMods is compared for each mod and if a difference is detected the mod is copied
+* If the number of Backup Copies is 2: 
+* Timestamp between Backup1 and Backup2 is compared for each mod and if a difference is detected the mod is copied
+* Timestamp between UserMods and Backup1 is compared for each mod and if a difference is detected the mod is copied
+* Timestamp between Content and UserMods is compared for each mod and if a difference is detected the mod is copied
 
 ### 8 File Handling Logic:
-*
-Rename mods
-Merge Mods
-Steam Info cached, considered stale, updated if author not unknown
-Unsubscribe
-Delete
-Unsubscribe and Purge
-Cleanup methods
+* Rename mods: If the mod exists in Content the context is Copy and Rename which renames the mod in UserMods
+* Rename mods: If the mod does not exist in Content the context is Rename which just renames the mod in UserMods
+* Merge Mods: Merges selected mods into the new mod and puts the output into the UserMods folder
+* Unsubscribe: This context only shows up if the does exist in Content (using this will unsubscribe via Steam AND delete from UserMods as well as Backups)
+* Delete: This context only shows up if the mod does not exist in Content (using this will delete the mod from UserMods)
+* Cleanup will simply nuke the contents of the UserMod folder
 
-### 8 Backup Folder Logic:
-* Backup path can be set separately for each game
-Detect thumbnail issues
-Backup folders (multiple)
-Unsubscribe
-Cleanup methods
-Autobackup of CA files
-
-### 9 User Mod Folder Logic:
-*
-Detect thumbnail issues
-Allow migration of folders (user path)
+### 9 UserMod Folder Logic:
+* Option added to set to the Path for this
+* This folder is intended for to be the clean slate folder where it has no impact on the Data folder, can be easily wiped, and synchronized with the backup folders
 
 ### 10 File Loading Logic:
-*  File content loading at start Affects merge, view contents, ect
+* No files are loaded at the start unless Conflict detection is enabled. Using options that require a loaded mod (such as View Contents, Merge, ect) will load the mod on demand and add it to the loaded mod list
+* Potentially implement a quick header load for validating pack files (due to invalid pack file issues that have happened)
+* If Conflict Detection is enabled, Mods are loaded per usual
 
 ### 11 Upload Folder Logic:
-*
+* Upload folder is untouched by the manager at this time until the Uploader functionality is available
 
