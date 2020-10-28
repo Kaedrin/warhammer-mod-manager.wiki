@@ -29,6 +29,12 @@
 * Assign the SteamID for the Current game (and it's path) now that you have finally chosen one
 * Continue to preference loading once you have a valid location (or game):
 
+### 3c. Scan for New Games Logic:
+* Scan for unowned games
+* Update CoreData
+* Serialize CoreData
+* Enable New UI Options
+
 ### 4 Preference Loading Logic:
 * Load the ModManagerSettingsV3 file (up from v2)
 * Add option to bypass Steam for mod info (but not for the ownership check, IsSteamRunning check)
