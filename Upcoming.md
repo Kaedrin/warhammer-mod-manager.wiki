@@ -49,6 +49,7 @@ Support for two new RPFM features added
 18. Try to fix adding mods to profiles being added out of alpha order (whatever the sequence is that causes this) so that profiles are always alpha unless a user chooses. When a priority change is done, disable the alpha bark
 19. New option -> Deep Clean for Data (all user hak/png files scrubbed, not just loaded ones)
 20. Move all new menu code to Menu.cs
+21. Unknown author bug investigated
 
 Moved to 1.9:
 1. Out of Date check potentially added for 3K
