@@ -1,32 +1,3 @@
-Revised .15 draft change list
-
-1. Out of date check for Warhammer 2 updated for the Silence and the Fury DLC
-2. New option to force trigger downloads when a date discrepancy is detected between the Steam API and Content folder timestamps (Options -> Check Steam for Out of Date Mods). A message will pop up indicating if any are found letting you know that you need to refresh KMM after they are done downloading (check Steam and wait until they are finished downloading before clicking Refresh)
-3. Troubleshooting Guide URL updated
-4. Profiles menu now has a new option for "Export Current Profile to Clipboard" 
-5. Profiles menu now has a new option for "Export Current Profile to HTML" which includes URLs to their steam page(s)
-6. Profiles menu now has a new option for "Export All Mods to HTML" which includes URLs to their steam page(s)
-7. Profiles menu now has a new option for "Export Selected Mods to HTML" which includes URLs to their steam page(s)
-8. Dark mode options has been added. Changing to dark mode will require a restart of KMM (as will changing back).
-9. Delete from data now correctly whacks the PNG file in all cases
-10. A warning is now given when a Webp malformed image is detected. .WEBP images renamed as .PNG do not work with KMM and .Net programs
-11. Steamworks has been rolled back for greater compatibility at this time
-12. Pack files that have a % in the pack file name now properly give a warning instead of just erroring out
-13. A VirusTotal scan report from https://www.virustotal.com/ has been added to the .zip for each release.
-14. Pack type doesn't show when Conflict detect is on?
-15. New Right Click option "Delete from Data (Multiple)"
-16. New Right Click option "Unsubscribe from Steam and Delete (Multiple)"
-17. Right Click option "Unsubscribe (Steam) and Delete" renamed "Unsubscribe from Steam and Delete"
-18. RPFM specific files "extra_packfile.rpfm_reserved", "settings.rpfm_reserved" and "notes.rpfm_reserved" are now excluded from conflict checks
-19. Open Data folder option
-20. Open Content folder option
-21. Clean Data and Exit
-22. New Option to delete Content files for out of date check (to ensure maximum ability to get the latest, not relying on steam to replace out of date mods with the download but deleting the Content version then letting the download get a fresh copy)
-23. Blah Blah Not For You
-
-Those without an x in front still need verification/their feature branch checked in/will change as I constantly update the .15 line.
-
-
 Moved to 1.8.16
 1. New option to disable generals for custom battles which can be found in the Options menu with the name "Disable Generals for Custom Battles." Please note that this setting affects the user script which affects multiplayer compatibility. All users must have this setting enabled or disabled equally.
 2. Full support for all of the settings in the User Script Modification document. Included in the .zip is a .TXT file named "UserScriptModification.txt" which has all of the options option added (Beta) for War2 with their defaults already set. Changing the true/false value will cause KMM to set the value the next time KMM starts and the Launch button is pressed. 
