@@ -28,6 +28,7 @@ Support for two new RPFM features added
 26. ConflictScanSelectedOnly option
 
 Moved to 1.9:
+0. Content only loading for the titles that support it. No more copying to Data
 1. Out of Date check potentially added for 3K
 2. Readme option/link at the top added (disabled option moved out of Information, will be incredibly barebones for now as it's going to be more of a FAQ till 1.9 and Content loading get completed)
 3. Export Profile to Steam Collection (or Update)
