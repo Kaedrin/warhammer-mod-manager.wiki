@@ -47,4 +47,4 @@ Moved to 1.9:
 16. Napoleon Support
 17. Global search Steam Data, File name, and file contents (if enabled for the last)
 18. Review Shogun 2 vs Saga: Fall of the Samurai
-19. Review open issues can close them
+19. Review open issues can review/fix/close them
