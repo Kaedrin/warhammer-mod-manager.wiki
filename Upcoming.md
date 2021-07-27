@@ -28,21 +28,22 @@ Support for two new RPFM features added
 26. ConflictScanSelectedOnly option
 
 Moved to 1.9:
-0. Content only loading for the titles that support it. No more copying to Data
-1. Out of Date check potentially added for 3K
-2. Readme option/link at the top added (disabled option moved out of Information, will be incredibly barebones for now as it's going to be more of a FAQ till 1.9 and Content loading get completed)
-3. Export Profile to Steam Collection (or Update)
-4. Import Profile from Steam Collection 
-5. Validate and Clean Data option added which will compare Content and Data and remove anything from Data that is not in Content. WARNING: This is meant for maximum multiplayer compatibility and is NOT meant for mod developers using the Data folder. Be careful when you use this option!
-6. Uploader now available
-7. Add set alternate path option for Uploads to Author section
-8. Add set alternate path option for Mods to Author section
-9. Option to add new pack to auto merge
-10. Add new option to update auto-merge with modlist.txt file
-11. Add option to add steam item to favorites?
-12. Backup path can now be set separately for each game
-13.  Ability for Mod Author's to have a readme.txt displayed via Right Click option
-14. Mods missing from profile on load will be reported to the user
-15. Napoleon Support
-16. Global search Steam Data, File name, and file contents (if enabled for the last)
-17. Review Shogun 2 vs Saga: Fall of the Samurai
+
+1. Content only loading for the titles that support it. No more copying to Data
+2. Out of Date check potentially added for 3K
+3. Readme option/link at the top added (disabled option moved out of Information, will be incredibly barebones for now as it's going to be more of a FAQ till 1.9 and Content loading get completed)
+4. Export Profile to Steam Collection (or Update)
+5. Import Profile from Steam Collection 
+6. Validate and Clean Data option added which will compare Content and Data and remove anything from Data that is not in Content. WARNING: This is meant for maximum multiplayer compatibility and is NOT meant for mod developers using the Data folder. Be careful when you use this option!
+7. Uploader now available
+8. Add set alternate path option for Uploads to Author section
+9. Add set alternate path option for Mods to Author section
+10. Option to add new pack to auto merge
+11. Add new option to update auto-merge with modlist.txt file
+12. Add option to add steam item to favorites?
+13. Backup path can now be set separately for each game
+14.  Ability for Mod Author's to have a readme.txt displayed via Right Click option
+15. Mods missing from profile on load will be reported to the user
+16. Napoleon Support
+17. Global search Steam Data, File name, and file contents (if enabled for the last)
+18. Review Shogun 2 vs Saga: Fall of the Samurai
