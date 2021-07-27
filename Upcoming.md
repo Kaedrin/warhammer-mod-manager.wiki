@@ -50,6 +50,11 @@ Support for two new RPFM features added
 19. New option -> Deep Clean for Data (all user hak/png files scrubbed, not just loaded ones)
 20. Move all new menu code to Menu.cs
 21. Unknown author bug investigated
+22. Profiles menu now has a new option for "Export Checked Mods to HTML" which includes URLs to their steam page(s)
+23. Pack files that have a % in the pack file name now properly give a warning instead of just erroring out
+24. Steamworks has been rolled back for greater compatibility at this time
+25. Pack type doesn't show when Conflict detect is on?
+26. ConflictScanSelectedOnly option
 
 Moved to 1.9:
 1. Out of Date check potentially added for 3K
