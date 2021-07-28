@@ -1,4 +1,4 @@
-Moved to 1.8.16
+v1.8.16
 1. New option to disable generals for custom battles which can be found in the Options menu with the name "Disable Generals for Custom Battles." Please note that this setting affects the user script which affects multiplayer compatibility. All users must have this setting enabled or disabled equally.
 2. Full support for all of the settings in the User Script Modification document. Included in the .zip is a .TXT file named "UserScriptModification.txt" which has all of the options option added (Beta) for War2 with their defaults already set. Changing the true/false value will cause KMM to set the value the next time KMM starts and the Launch button is pressed. 
 3. New option to disable loading of mod contents (Alpha, FAST performance but some options may not work, ~4x)
@@ -26,6 +26,9 @@ Support for two new RPFM features added
 24. Steamworks has been rolled back for greater compatibility at this time
 25. Pack type doesn't show when Conflict detect is on?
 26. ConflictScanSelectedOnly option
+27. RPFM path option now looks for rpfm.exe since the EXE name was changed
+28. Force steam update now changes when checked
+
 
 Moved to 1.9:
 
