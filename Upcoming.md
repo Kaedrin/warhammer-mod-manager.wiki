@@ -28,7 +28,7 @@ Support for two new RPFM features added
 26. ConflictScanSelectedOnly option
 27. RPFM path option now looks for rpfm.exe since the EXE name was changed
 28. Force steam update now changes when checked
-
+29. Review Shogun 2 vs Saga: Fall of the Samurai
 
 Moved to 1.9:
 
@@ -49,5 +49,4 @@ Moved to 1.9:
 15. Mods missing from profile on load will be reported to the user
 16. Napoleon Support
 17. Global search Steam Data, File name, and file contents (if enabled for the last)
-18. Review Shogun 2 vs Saga: Fall of the Samurai
-19. Review open issues can review/fix/close them
+18. Review open issues can review/fix/close them
