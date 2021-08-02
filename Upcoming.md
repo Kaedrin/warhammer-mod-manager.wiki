@@ -15,7 +15,7 @@ Support for two new RPFM features added
 13. Add mergedmodslist.txt to merged mods to display which packs were sourced, including date
 14. New options for Open folders in windows explorer for mod author section
 15. Merge mod capability will only allow “movie only” and “non-movie” groups to be merged
-16. Check for downloads option added
+16. Review Shogun 2 vs Saga: Fall of the Samurai
 17. Profiles library xml added. On load profile, check if alpha and pop a message if not. Store decisions to preserve non-alpha. 
 18. Try to fix adding mods to profiles being added out of alpha order (whatever the sequence is that causes this) so that profiles are always alpha unless a user chooses. When a priority change is done, disable the alpha bark
 19. New option -> Deep Clean for Data (all user hak/png files scrubbed, not just loaded ones)
@@ -28,7 +28,6 @@ Support for two new RPFM features added
 26. ConflictScanSelectedOnly option
 27. RPFM path option now looks for rpfm.exe since the EXE name was changed
 28. Force steam update now changes when checked
-29. Review Shogun 2 vs Saga: Fall of the Samurai
 
 Moved to 1.9:
 
